@@ -1,0 +1,20 @@
+{
+  "name": "cvmmlst",
+  "package": "cvmmlst",
+  "version": "1.0.0",
+  "title": "مكتبة cvmmlst — مكتبة cvmmlst للغة APL للغة APL",
+  "description": "مكتبة cvmmlst للغة APL. كلمات عربية للغة APL تلف حزمة cvmmlst.",
+  "entry": "cvmmlst_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cvmmlst"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cvmmlst"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cvmmlst"
+}
