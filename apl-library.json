@@ -3,7 +3,7 @@
  "package": "cvmmlst",
  "version": "1.0.0",
  "title": "مكتبة cvmmlst للغة APL",
- "description": "مكتبة cvmmlst للغة APL. كلمات عربية للغة APL تلف حزمة cvmmlst.",
+ "description": "تحليل تسلسلات MLST الجينية بأسماء عربية: إضافة المخططات وقراءة الملفات.",
  "entry": "cvmmlst_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
